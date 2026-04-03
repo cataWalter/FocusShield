@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FocusShield</string>
+    <string name="app_description">Dopamine Detox &amp; App Blocker</string>
+    
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_stats">Stats</string>
+    <string name="nav_settings">Settings</string>
+    
+    <!-- Home Screen -->
+    <string name="no_active_sessions">No active sessions</string>
+    <string name="start_session">Start Session</string>
+    <string name="create_session">Create Session</string>
+    <string name="active_session">Active Session</string>
+    <string name="remaining_time">Remaining: %1$s</string>
+    <string name="blocked_apps_count">%1$d apps blocked</string>
+    
+    <!-- Session -->
+    <string name="session_name">Session Name</string>
+    <string name="session_duration">Duration</string>
+    <string name="strict_mode">Strict Mode</string>
+    <string name="strict_mode_description">Cannot cancel until timer expires</string>
+    <string name="select_apps">Select Apps</string>
+    <string name="minutes">%1$d min</string>
+    <string name="hours">%1$d hr</string>
+    
+    <!-- Apps Screen -->
+    <string name="search_apps">Search apps…</string>
+    <string name="all_apps">All Apps</string>
+    <string name="selected_apps">Selected</string>
+    <string name="categories">Categories</string>
+    <string name="no_apps_found">No apps found</string>
+    
+    <!-- Categories -->
+    <string name="category_social">Social</string>
+    <string name="category_games">Games</string>
+    <string name="category_entertainment">Entertainment</string>
+    <string name="category_productivity">Productivity</string>
+    <string name="category_other">Other</string>
+    
+    <!-- Stats Screen -->
+    <string name="usage_stats">Usage Stats</string>
+    <string name="cheat_attempts">Cheat Attempts</string>
+    <string name="total_blocked_time">Total Blocked Time</string>
+    <string name="today">Today</string>
+    <string name="this_week">This Week</string>
+    <string name="this_month">This Month</string>
+    <string name="no_stats_yet">No statistics yet</string>
+    
+    <!-- Settings Screen -->
+    <string name="permissions">Permissions</string>
+    <string name="overlay_permission">Overlay Permission</string>
+    <string name="usage_stats_permission">Usage Stats Permission</string>
+    <string name="accessibility_permission">Accessibility Permission</string>
+    <string name="device_admin">Device Admin</string>
+    <string name="device_admin_description">Enable strict mode protection</string>
+    <string name="about">About</string>
+    <string name="version">Version %1$s</string>
+    <string name="open_source">Open Source</string>
+    
+    <!-- Blocking Overlay -->
+    <string name="blocked_title">App Blocked</string>
+    <string name="blocked_message">Stay focused! You started this session for a reason.</string>
+    <string name="blocked_remaining">Time remaining: %1$s</string>
+    <string name="go_back">Go Back</string>
+    
+    <!-- Permissions Required -->
+    <string name="permission_required">Permission Required</string>
+    <string name="permission_overlay_desc">Required to show blocking screen</string>
+    <string name="permission_usage_desc">Required to track app usage</string>
+    <string name="permission_accessibility_desc">Required for surgical blocking</string>
+    <string name="grant_permission">Grant Permission</string>
+    
+    <!-- Common -->
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="confirm">Confirm</string>
+    <string name="ok">OK</string>
+    <string name="error">Error</string>
+    <string name="success">Success</string>
+</resources>
